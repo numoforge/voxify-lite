@@ -17,7 +17,7 @@ playback behavior were changed.
 
 - APK asset: `Voxify-Lite-v1.2.5.apk` (universal: arm64-v8a, armeabi-v7a,
   x86, x86_64), Android 8.0+ (minSdk 26)
-- SHA-256: `TODO — filled in after the signed CI build`
+- SHA-256: `523ae00e33afa41c80374bcaf0955ec88ea43b573e414afc83e7277e0393dded`
 - Signing certificate SHA-256 fingerprint:
   `a05891f8e72399d1d5f2a1772f2e073f841d1bb3ec694cc115556ae61d01fc66`
 
