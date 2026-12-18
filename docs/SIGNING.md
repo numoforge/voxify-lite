@@ -133,5 +133,5 @@ keystore and password themselves are never committed to this repository.
 Certificate SHA-256 fingerprint (safe to publish):
 
 ```
-6F:7C:A5:37:E0:CF:C2:BB:E0:47:AA:3E:D0:FE:0A:CF:52:EC:3E:9D:A9:65:07:09:F0:92:04:8A:A2:12:2A:8C
+A0:58:91:F8:E7:23:99:D1:D5:F2:A1:77:2F:2E:07:3F:84:1D:1B:B3:EC:69:4C:C1:15:55:6A:E6:1D:01:FC:66
 ```
