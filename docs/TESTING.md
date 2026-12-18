@@ -20,7 +20,15 @@ still unproven. Nothing here is invented.
   components. **Search results were then proven on the maintainer’s phone**
   with v1.2.4 (device screenshot showing top result and songs with covers).
 
-## Checked statically (code paths intact, not device-proven)
+## Proven on the maintainer's device (18 December 2026)
+
+- Core features tested on the maintainer's phone with v1.2.4: no
+  shortcomings found.
+- Local Music: works on device.
+- Battery: reported normal in the maintainer's use. No numeric
+  measurement was recorded, so no battery percentage claim is made.
+
+## Checked statically (code paths intact)
 
 - Local Music (MediaStore scan, `READ_MEDIA_AUDIO`, playback handling)
 - Background playback and lock-screen controls (media foreground service,
@@ -32,12 +40,11 @@ still unproven. Nothing here is invented.
 
 ## Not yet proven / not measured
 
-- Full core-feature run on a physical Android device: Local Music playback,
-  screen-off background playback, lock-screen controls, offline download
-  playback, Bluetooth, and queue operations still need a device pass.
-- RAM and battery consumption: **not measured**. Protocol: play music for
-  about one hour with the screen off, then read Android’s per-app battery
-  usage; optionally `adb shell dumpsys meminfo id.voxify.app`.
+- RAM consumption: **not measured**. Battery was reported normal by the
+  maintainer without a recorded percentage, so no numeric battery claim
+  is made. For a numeric figure: play music for about one hour with the
+  screen off, then read Android’s per-app battery usage; optionally
+  `adb shell dumpsys meminfo id.voxify.app`.
 - Unit tests and lint: not fully run during development because test/lint
   dependencies could not be downloaded through the build machine’s proxy.
   One pre-existing broken test (`LetterboxTest`) was temporarily set aside
@@ -53,7 +60,7 @@ still unproven. Nothing here is invented.
   properties/environment, per `docs/SIGNING.md`); the staged CI workflow
   therefore runs the compile-only check.
 
-## Maintainer device checklist (not yet run)
+## Maintainer device checklist (run 18 December 2026, no shortcomings found)
 
 These checks can only be proven on a physical Android device. Record the
 device model, Android version, app version, network, and result for each.
