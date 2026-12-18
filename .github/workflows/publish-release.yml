@@ -20,7 +20,7 @@ jobs:
         uses: actions/download-artifact@v4
         with:
           name: voxify-lite-release-apk
-          run-id: 50229279260
+          run-id: 50236337915
           github-token: ${{ secrets.GITHUB_TOKEN }}
           path: artifact
       - name: Rename and verify APK checksum
@@ -28,13 +28,13 @@ jobs:
           set -euo pipefail
           APK=$(find artifact -name '*.apk' | head -n 1)
           test -n "$APK"
-          cp "$APK" Voxify-Lite-v1.2.4.apk
-          echo "66bb24a67deb173b97615f7fd9d3fb323e60e5262c76cd615e97b123b6f6356b  Voxify-Lite-v1.2.4.apk" | sha256sum -c -
-          ls -l Voxify-Lite-v1.2.4.apk
-      - name: Create GitHub Release v1.2.4
+          cp "$APK" Voxify-Lite-v1.2.5.apk
+          echo "523ae00e33afa41c80374bcaf0955ec88ea43b573e414afc83e7277e0393dded  Voxify-Lite-v1.2.5.apk" | sha256sum -c -
+          ls -l Voxify-Lite-v1.2.5.apk
+      - name: Create GitHub Release v1.2.5
         env:
           GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
         run: |
-          gh release create v1.2.4 Voxify-Lite-v1.2.4.apk \
-            --title "Voxify Lite v1.2.4" \
-            --notes-file docs/RELEASE_NOTES_v1.2.4.md
+          gh release create v1.2.5 Voxify-Lite-v1.2.5.apk \
+            --title "Voxify Lite v1.2.5" \
+            --notes-file docs/RELEASE_NOTES_v1.2.5.md
