@@ -154,9 +154,7 @@ fun AboutScreen(
                 )
                 Spacer(Modifier.height(8.dp))
                 Text(
-                    text = "Pemutar musik ringan bergaya Dark Premium: putar, cari, " +
-                        "download offline, lagu lokal, lirik sinkron, dan equalizer " +
-                        "dalam satu aplikasi kecil dan hemat baterai.",
+                    text = stringResource(R.string.voxify_about_description),
                     style = MaterialTheme.typography.bodyMedium,
                     color = MaterialTheme.colorScheme.onSurfaceVariant,
                     textAlign = TextAlign.Center,
@@ -165,7 +163,7 @@ fun AboutScreen(
                 Spacer(Modifier.height(16.dp))
                 // Required GPL-3.0 attribution for the upstream project.
                 Text(
-                    text = "Berbasis Blazify (GPL-3.0) \u00A9 Rajendra Pandey",
+                    text = stringResource(R.string.voxify_about_attribution),
                     style = MaterialTheme.typography.bodySmall,
                     color = MaterialTheme.colorScheme.onSurfaceVariant.copy(alpha = 0.7f),
                     textAlign = TextAlign.Center,
