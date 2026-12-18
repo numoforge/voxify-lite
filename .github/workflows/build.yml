@@ -1,0 +1,25 @@
+name: Build check
+
+# Validation only: this workflow never modifies the application, never
+# signs a release, and never publishes anything. It is staged for review
+# and must not be enabled before the maintainer approves publication.
+
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-java@v4
+        with:
+          distribution: temurin
+          java-version: "21"
+      # Compile-only check: assembling a signed APK requires the maintainer's
+      # private signing keystore, which is never in the repository.
+      - name: Compile release variant (no signing, no APK)
+        run: ./gradlew :app:compileFossReleaseKotlin --no-daemon
