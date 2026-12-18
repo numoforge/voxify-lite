@@ -6,9 +6,9 @@
 
 <p align="center"><strong>A lightweight, dark-premium Android music player.</strong></p>
 
-> **Status: pre-publication staging.** This repository layout is being prepared
-> for review. No public release has been published yet, and the final
-> application (v1.2.4) is unchanged by this documentation work.
+> **Latest release: v1.2.4.** The signed release APK is available from
+> [GitHub Releases](https://github.com/numoforge/voxify-lite/releases).
+> The application is final at v1.2.4; documentation updates do not change it.
 
 Voxify Lite is a trimmed fork of
 [Blazify](https://github.com/rajendra7169/blazify) (itself based on Metrolist
@@ -54,8 +54,11 @@ The goal is small, light, stable, and comfortable — in that order of
 protection: stability and core function win over chasing the smallest
 possible size.
 
-- **Measured APK size:** the final v1.2.4 release APK is **7,733,912 bytes
-  (7.37 MiB)**, universal across four ABIs. For comparison, the upstream
+- **Measured APK size:** the final v1.2.4 development-signed APK measured
+  **7,733,912 bytes (7.37 MiB)**, universal across four ABIs. The
+  release-signed CI build was delivered as a workflow artifact zip of
+  7,246,943 bytes; that figure is the compressed artifact containing the
+  APK, not the APK file size itself. For comparison, the upstream
   Blazify code built as a release with the same configuration measured
   16,073,808 bytes, and the official Blazify v9.21.0 release is about 17 MB.
   Comparisons are release-versus-release only.
@@ -73,25 +76,27 @@ possible size.
   Power-friendly defaults include a pure-black theme, dynamic album color
   off, and heavy audio effects off by default.
 
-Battery and RAM have **not** been measured on a physical device yet, so this
-project makes no numeric battery or RAM claims. See
+Battery use was reported as normal by the maintainer on a physical device,
+with no numeric measurement recorded, and RAM consumption has **not** been
+measured. This project therefore makes no numeric battery or RAM claims. See
 [`docs/TESTING.md`](docs/TESTING.md).
 
 ## Installation
 
-Once published, install from **GitHub Releases**:
+Install from [**GitHub Releases**](https://github.com/numoforge/voxify-lite/releases):
 
 1. Open the repository’s **Releases** page.
-2. Download the `Voxify.apk` asset from the latest release.
+2. Download the APK asset from the latest release.
 3. Verify the SHA-256 checksum listed in the release notes.
 4. Allow installation from your browser/file manager when Android asks, then
    install. Updates install over the previous version without deleting app
    data, as long as they are signed with the same release key.
 
-> The first public release will be signed with a dedicated Voxify release
-> key, not the persistent debug key used during development. Anyone who
-> installed a development build will need one clean reinstall at that point;
-> after that, updates are consistent. See
+> Public releases are signed with a dedicated Voxify release key, not the
+> persistent debug key used during development. Anyone who installed a
+> development build must uninstall it once before installing the public
+> release; after that, updates signed with the same release key install in
+> place. See
 > [`docs/SIGNING.md`](docs/SIGNING.md).
 
 ## Building from source
