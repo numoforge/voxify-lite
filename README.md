@@ -133,3 +133,10 @@ option) any later version. See [`LICENSE`](LICENSE) for the full text and
 
 Voxify Lite is not affiliated with YouTube or Google. Streaming availability
 depends on the upstream service and can change at any time.
+
+## Feedback
+
+Found a bug, have an idea, or just want to say hello? Send feedback by
+email to [genduck@astermail.org](mailto:genduck@astermail.org?subject=Voxify%20Lite%20feedback),
+or open an issue in this repository.
+
