@@ -1,0 +1,40 @@
+name: Publish release
+
+# One-time/manual publisher: takes the signed APK artifact from the
+# verified Release build run, renames it, verifies its checksum, and
+# creates the GitHub Release. Manual trigger only.
+
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: write
+  actions: read
+
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Download signed APK artifact from verified build run
+        uses: actions/download-artifact@v4
+        with:
+          name: voxify-lite-release-apk
+          run-id: 50229279260
+          github-token: ${{ secrets.GITHUB_TOKEN }}
+          path: artifact
+      - name: Rename and verify APK checksum
+        run: |
+          set -euo pipefail
+          APK=$(find artifact -name '*.apk' | head -n 1)
+          test -n "$APK"
+          cp "$APK" Voxify-Lite-v1.2.4.apk
+          echo "66bb24a67deb173b97615f7fd9d3fb323e60e5262c76cd615e97b123b6f6356b  Voxify-Lite-v1.2.4.apk" | sha256sum -c -
+          ls -l Voxify-Lite-v1.2.4.apk
+      - name: Create GitHub Release v1.2.4
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          gh release create v1.2.4 Voxify-Lite-v1.2.4.apk \
+            --title "Voxify Lite v1.2.4" \
+            --notes-file docs/RELEASE_NOTES_v1.2.4.md
