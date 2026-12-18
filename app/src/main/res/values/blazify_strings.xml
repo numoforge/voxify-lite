@@ -1286,6 +1286,8 @@
     <string name="about_me_body">I\'m Rajendra Pandey, an independent app developer from Nepal who loves turning ideas into polished, everyday experiences. Blazify is my take on music streaming: fast, beautiful and personal, crafted from the ground up with Kotlin and Jetpack Compose. I care about the little details that make an app feel effortless, and I\'m always tinkering to make it better. Thanks for being here and letting my work be part of your day.</string>
     <string name="buy_me_a_coffee">Buy me a coffee</string>
     <string name="coffee_dialog_subtitle">Scan the code to support Blazify</string>
+    <string name="voxify_about_description">A lightweight dark-premium music player: playback, search, offline downloads, local songs, synchronized lyrics, and an equalizer in one small, battery-friendly app.</string>
+    <string name="voxify_about_attribution">Based on Blazify (GPL-3.0) © Rajendra Pandey</string>
     <string name="made_with_love">Made with ❤️ for music lovers</string>
     <string name="about_open_source">Free and open source under GPL-3.0</string>
     <string name="arrange">Arrange</string>
