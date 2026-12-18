@@ -1,0 +1,39 @@
+# Android / Gradle
+.gradle/
+.kotlin/
+build/
+app/build/
+innertube/build/
+lrclib/build/
+local.properties
+*.iml
+.idea/
+captures/
+.externalNativeBuild/
+.cxx/
+
+# Signing — never commit keys or passwords
+*.keystore
+*.jks
+keystore.properties
+signing.properties
+*.p12
+
+# Secrets / local configuration
+.env
+.env.*
+*.secret
+credentials*.json
+google-services.json
+
+# OS / editor
+.DS_Store
+Thumbs.db
+*.swp
+.vscode/
+
+# Generated artifacts
+*.apk
+*.aab
+*.apks
+output-metadata.json

@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Voxify splash: purple V fades in on near-black. -->
+<animated-vector xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:aapt="http://schemas.android.com/aapt">
+    <aapt:attr name="android:drawable">
+        <vector android:width="288dp" android:height="288dp"
+            android:viewportWidth="108" android:viewportHeight="108">
+            <group android:name="v" android:alpha="0">
+                <path android:pathData="M28,30 L42.5,30 L54,60.5 L65.5,30 L80,30 L60.5,82 L47.5,82 Z">
+                    <aapt:attr name="android:fillColor"><gradient android:type="linear" android:startX="54" android:startY="28"
+                android:endX="54" android:endY="84"
+                android:startColor="#C4B5FD" android:endColor="#8B5CF6"/></aapt:attr>
+                </path>
+                <path android:fillColor="#FFFFFF" android:pathData="M50.5,38.5 L50.5,47.5 L58.5,43 Z"/>
+            </group>
+        </vector>
+    </aapt:attr>
+    <target android:name="v">
+        <aapt:attr name="android:animation">
+            <objectAnimator xmlns:android="http://schemas.android.com/apk/res/android"
+                android:propertyName="alpha" android:valueFrom="0" android:valueTo="1"
+                android:valueType="floatType" android:duration="450"/>
+        </aapt:attr>
+    </target>
+</animated-vector>

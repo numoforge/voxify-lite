@@ -1,0 +1,15 @@
+title = "Voxify Lite gitleaks config"
+
+# Narrow allowlist for the inherited public YouTube/InnerTube client key.
+# This is a public client identifier shared by all users of upstream
+# clients, not a project credential. See SECURITY.md and
+# docs/API_KEY_AUDIT.md. No other secrets are allowlisted.
+[allowlist]
+description = "Inherited public InnerTube client key (not a credential)"
+paths = [
+  '''(^|/)innertube/.*/InnerTube\.kt$''',
+  '''(^|/)potoken/PoTokenWebView\.kt$''',
+]
+regexes = [
+  '''AIza[0-9A-Za-z_-]{35}''',
+]

@@ -1,0 +1,22 @@
+name: Feature request
+description: Suggest an improvement for Voxify Lite
+labels: [enhancement]
+body:
+  - type: textarea
+    id: problem
+    attributes:
+      label: Problem or need
+      description: What are you trying to do that Voxify Lite does not support well?
+    validations:
+      required: true
+  - type: textarea
+    id: proposal
+    attributes:
+      label: Proposed solution
+    validations:
+      required: true
+  - type: textarea
+    id: weight
+    attributes:
+      label: Size / battery impact
+      description: Voxify Lite protects stability, core function, lightness, and battery. How does this proposal respect that?
