@@ -46,5 +46,6 @@ normalization/crossfade/spatial/glow off by default, downloads on Wi-Fi
 only by default, balanced (AUTO) streaming quality, three lyric providers.
 
 Streaming still uses battery and data; the goal is removing the extra drain
-from side features. Real battery/RAM measurement on a device is pending —
-see `docs/TESTING.md`.
+from side features. Battery use was reported as normal by the maintainer without a numeric
+measurement, and RAM consumption has not been measured — see
+`docs/TESTING.md`. No numeric battery or RAM claim is made.

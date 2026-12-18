@@ -49,16 +49,21 @@ still unproven. Nothing here is invented.
   dependencies could not be downloaded through the build machine’s proxy.
   One pre-existing broken test (`LetterboxTest`) was temporarily set aside
   during render checks and restored unchanged.
-- Staged-source build validation (18 December 2026, on a separate copy of
-  the staging tree, offline): `:app:compileFossReleaseKotlin` succeeded
-  (5m 17s), proving the staged source compiles as published. A full
-  `:app:assembleFossRelease` stops at `validateSigningFossRelease` because
-  the local persistent debug keystore is deliberately not part of staging
-  and must never be published; no APK was produced, signed, or replaced,
-  and the final v1.2.4 APK is unchanged. Before publication the maintainer
-  must decide how public/CI builds sign (release keystore via local
-  properties/environment, per `docs/SIGNING.md`); the staged CI workflow
-  therefore runs the compile-only check.
+- Source build validation (18 December 2026): an offline
+  `:app:compileFossReleaseKotlin` check on a separate copy of the source
+  tree succeeded (5m 17s). The full signed release build was then verified
+  in GitHub Actions: run #3 on 18 December 2026 succeeded in 13m 58s on a
+  standard GitHub-hosted `ubuntu-latest` runner, using balanced CI memory
+  settings (Gradle heap 4 GB, Kotlin daemon heap 2 GB, parallel execution
+  off, maximum 2 workers) with R8 minification active. The resulting APK
+  SHA-256 is
+  `66bb24a67deb173b97615f7fd9d3fb323e60e5262c76cd615e97b123b6f6356b`,
+  and its signing certificate SHA-256 fingerprint is
+  `a05891f8e72399d1d5f2a1772f2e073f841d1bb3ec694cc115556ae61d01fc66`,
+  matching the maintainer's release keystore. Actual RAM consumption
+  during the CI build was not recorded and is therefore not measured; no
+  numeric RAM claim is made. The CI artifact zip containing the APK was
+  7,246,943 bytes (compressed artifact size, not the APK file size).
 
 ## Maintainer device checklist (run 18 December 2026, no shortcomings found)
 

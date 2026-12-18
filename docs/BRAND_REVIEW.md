@@ -5,6 +5,10 @@ legal advice. No registered-trademark database search (DJKI Indonesia,
 USPTO, EUIPO) has been done yet. The application name, package ID, and
 branding are unchanged; any rename needs the maintainer's explicit approval.
 
+**Maintainer decision (18 December 2026):** keep the name “Voxify Lite”
+and accept the residual conflict risk documented below, rather than
+changing the final application, package ID, branding, or screenshots.
+
 ## Existing uses of "Voxify" in music/audio
 
 | Name | Field | Platform | Notes |

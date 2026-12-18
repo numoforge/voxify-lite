@@ -1,7 +1,6 @@
 # Building Voxify Lite
 
-> Pre-publication staging. These instructions describe the final v1.2.4
-> application as-is; building must not change the application.
+> These instructions describe the final v1.2.4 application as-is.
 
 ## Requirements
 
@@ -23,19 +22,28 @@ minification and resource shrinking.
 ## Signing
 
 Development builds were signed with a persistent local debug key so updates
-could install over previous builds without deleting data. **Do not use a
-debug key for public distribution.** The first public release must use a
-dedicated Voxify release keystore; see `docs/SIGNING.md` for the plan,
-backup guidance, and the one-time clean-reinstall consequence for anyone who
-installed a development build.
+could install over previous builds without deleting data. Public releases
+are signed with a dedicated Voxify release keystore through GitHub Actions
+secrets; see `docs/SIGNING.md` for the certificate fingerprint, backup
+guidance, and the one-time clean-reinstall consequence for anyone who
+installed a development build. **Do not use a debug key for public
+distribution.**
 
 Never commit a keystore, key password, or `keystore.properties` to Git. They
 are covered by `.gitignore`.
 
 ## Reproducibility note
 
-The published source must correspond exactly to the released APK. During
-staging, a clean build from the staged source tree has **not** yet been
-re-verified, because the final application must not be rebuilt or replaced
-without the maintainer’s explicit approval. This verification is listed as
-pending in the pre-publication report.
+The published source corresponds to the released APK. On 18 December 2026,
+the release workflow (run #3) built and signed the APK successfully from
+this source tree in 13m 58s on a standard GitHub-hosted `ubuntu-latest`
+runner. The CI build used balanced memory settings for that runner
+(Gradle heap 4 GB, Kotlin daemon heap 2 GB, parallel execution off,
+maximum 2 workers) with R8 minification active; those settings live in the
+workflow only and do not change the application. Actual RAM consumption
+during the build was not recorded, so it is reported as not measured.
+
+- Release APK SHA-256:
+  `66bb24a67deb173b97615f7fd9d3fb323e60e5262c76cd615e97b123b6f6356b`
+- Signing certificate SHA-256 fingerprint:
+  `a05891f8e72399d1d5f2a1772f2e073f841d1bb3ec694cc115556ae61d01fc66`

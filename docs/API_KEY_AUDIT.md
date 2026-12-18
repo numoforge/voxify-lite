@@ -1,6 +1,6 @@
 # Embedded API key and credential audit
 
-Audit date: 18 December 2026. Scope: the staged source copy of the final
+Audit date: 18 December 2026. Scope: the published source tree of the final
 v1.2.4 tree. **No key values are reproduced in this document.** Nothing was
 removed, replaced, or disabled; any change needs the maintainer's explicit
 approval after the feature impact is known.
@@ -12,12 +12,12 @@ approval after the feature impact is known.
 | `innertube/.../InnerTube.kt` (2 occurrences, same value) | `AIza...` literal sent as the `key` query parameter to the InnerTube (`youtubei/v1`) endpoints | Public YouTube/InnerTube **client key**, inherited from upstream |
 | `app/.../utils/potoken/PoTokenWebView.kt` (1 occurrence) | `AIza...` literal (`GOOGLE_API_KEY`) used by the PoToken/BotGuard web flow | Public Google client key, inherited from upstream |
 | `app/.../utils/potoken/PoTokenWebView.kt` | `REQUEST_KEY` constant for the BotGuard request | Public client request key, inherited from upstream |
-| `app/build.gradle.kts` | Signing passwords read from local properties/environment; a literal password only for the local persistent **debug** keystore (the standard Android debug convention) | Not a secret; the debug keystore file itself is not in staging and must never be published |
+| `app/build.gradle.kts` | Signing passwords read from local properties/environment; a literal password only for the local persistent **debug** keystore (the standard Android debug convention) | Not a secret; the debug keystore file itself is not in this repository and must never be published |
 | DeepL / Mistral / OpenRouter / OpenAI / Anthropic / xAI / Perplexity / Gemini services | API keys are **user-supplied** through in-app settings; no values are embedded in source | No embedded credential |
 
 No private keys, GitHub/AWS tokens, bearer literals, JWTs, credentialed
-URLs, literal cookies, machine paths, or keystore files were found in
-staging.
+URLs, literal cookies, machine paths, or keystore files were found in the
+source tree.
 
 ## Why the InnerTube literals are public client keys
 
@@ -81,4 +81,4 @@ Consequences for this fork:
    key parameter can be omitted (NewPipe/yt-dlp approach) without breaking
    search, playback, or PoToken. Do not change the final v1.2.4 for this.
 
-Approved by the maintainer: publish as upstream, with the SECURITY.md note and the narrow `.gitleaks.toml` allowlist added in staging. The key itself is unchanged, and the final v1.2.4 app is untouched.
+Approved by the maintainer: publish as upstream, with the SECURITY.md note and the narrow `.gitleaks.toml` allowlist included in this repository. The key itself is unchanged, and the final v1.2.4 app is untouched.

@@ -45,7 +45,7 @@ SDK (`gms` flavor).
 
 ## Trademark note
 
-“Voxify” is also used by other, unrelated music/audio apps. That conflict
-must be resolved by the maintainer before publication (for example by
-publishing as “Voxify Lite” with a distinguishing subtitle). This project
-is not affiliated with YouTube or Google.
+“Voxify” is also used by other, unrelated music/audio apps. The maintainer
+reviewed that conflict (see `docs/BRAND_REVIEW.md`) and decided to publish
+as “Voxify Lite”, accepting the residual name risk rather than changing the
+final application. This project is not affiliated with YouTube or Google.
