@@ -1,13 +1,16 @@
-# Voxify Lite
-
 <p align="center">
-  <img src="assets/logo.png" alt="Voxify Lite logo" width="128">
+  <img src="assets/banner.png" alt="Voxify Lite — a lightweight, dark-premium Android music player" width="100%">
 </p>
 
-<p align="center"><strong>A lightweight, dark-premium Android music player.</strong></p>
 
 > **Latest release: v1.2.5.** The signed release APK is available from
 > [GitHub Releases](https://github.com/numoforge/voxify-lite/releases).
+
+<p align="center">
+  <a href="https://github.com/numoforge/voxify-lite/releases/latest">
+    <img src="assets/download-android.png" alt="Download for Android" width="260">
+  </a>
+</p>
 
 Voxify Lite is a trimmed fork of
 [Blazify](https://github.com/rajendra7169/blazify) (itself based on Metrolist
