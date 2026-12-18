@@ -1,6 +1,10 @@
+# Voxify Lite
+
 <p align="center">
-  <img src="assets/banner.png" alt="Voxify Lite — a lightweight, dark-premium Android music player" width="100%">
+  <img src="assets/logo.png" alt="Voxify Lite logo" width="160">
 </p>
+
+<p align="center"><strong>A lightweight, dark-premium Android music player.</strong></p>
 
 
 > **Latest release: v1.2.5.** The signed release APK is available from
