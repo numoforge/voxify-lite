@@ -3,6 +3,13 @@
 Development history of Voxify Lite. Versions before the first public
 release were development builds signed with a persistent debug key.
 
+## v1.2.5 — 18 December 2026
+
+- About page description and attribution now follow the app language
+  (English / Indonesian) instead of always showing Indonesian.
+- "Report a problem" issue tracker now opens the Voxify Lite repository
+  (numoforge/voxify-lite) instead of the upstream Blazify repository.
+
 ## v1.2.4 — 18 December 2026
 
 - Fixed search results being squeezed to zero height by the chip-row edge
