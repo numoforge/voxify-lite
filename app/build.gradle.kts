@@ -59,8 +59,8 @@ android {
         applicationId = applicationIdOverride ?: baseApplicationId
         minSdk = 26
         targetSdk = 36
-        versionCode = 11
-        versionName = "1.2.4"
+        versionCode = 12
+        versionName = "1.2.5"
         resValue("string", "app_name", appNameOverride ?: "Voxify")
         // Voxify Lite ships Indonesian + English only
         resConfigs("en", "in")
